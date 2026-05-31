@@ -33,7 +33,7 @@ def draw(images, labels, boxes, scores, thrh=0.4):
             draw.rectangle(list(b), outline='red')
             draw.text((b[0], b[1]), text=f"{lab[j].item()} {round(scrs[j].item(), 2)}", fill='blue', )
 
-        im.save('torch_results.jpg')
+        im.save('torch_results_m_tuning5.jpg')
 
 
 def process_image(model, device, file_path, size=(640, 640)):

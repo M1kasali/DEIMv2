@@ -1,12 +1,12 @@
 __include__: [
-  '../dataset/coco_detection.yml',
+  '../dataset/custom_detection.yml',
   '../runtime.yml',
   '../base/dataloader.yml',
   '../base/optimizer.yml',
   '../base/deimv2.yml',
 ]
 
-output_dir: ./outputs/deimv2_dinov3_m_coco
+output_dir: ./outputs/deimv2_dinov3_m_coco_tuning
 
 DEIM:
   backbone: DINOv3STAs
@@ -64,6 +64,7 @@ no_aug_epoch: 12
 
 ## Our DataAug
 train_dataloader:
+  total_batch_size: 8
   dataset: 
     transforms:
       ops:

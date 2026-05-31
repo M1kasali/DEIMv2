@@ -1,6 +1,16 @@
 # Ignored Files
+ckpts/
 outputs/
-# ckpts/
+result*/
+saved_predictions_view/
+seg_algae/
+*.pth
+*.pt
+*.safetensors
+*.mp4
+*.onnx
+*.jpg
+*.png
 testenv/
 backup
 

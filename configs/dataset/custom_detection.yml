@@ -4,15 +4,15 @@ evaluator:
   type: CocoEvaluator
   iou_types: ['bbox', ]
 
-num_classes: 777 # your dataset classes
+num_classes: 1 # your dataset classes
 remap_mscoco_category: False
 
 train_dataloader:
   type: DataLoader
   dataset:
     type: CocoDetection
-    img_folder: /data/yourdataset/train
-    ann_file: /data/yourdataset/train/train.json
+    img_folder: /home/zjl/lxy/dataset/algae_dataset/Algae_Merged/images/train
+    ann_file: /home/zjl/lxy/dataset/algae_dataset/Algae_Merged/annotations/instances_train.json
     return_masks: False
     transforms:
       type: Compose
@@ -28,8 +28,10 @@ val_dataloader:
   type: DataLoader
   dataset:
     type: CocoDetection
-    img_folder: /data/yourdataset/val
-    ann_file: /data/yourdataset/val/val.json
+    img_folder: /home/zjl/lxy/dataset/algae_dataset/Algae_Merged/images/test
+    ann_file: /home/zjl/lxy/dataset/algae_dataset/Algae_Merged/annotations/instances_test.json
+    # img_folder: /home/zjl/lxy/dataset/algae_dataset/Algae_Dataset2/images/test
+    # ann_file: /home/zjl/lxy/dataset/algae_dataset/Algae_Merged/meta/instances_A2_test_1cls.json
     return_masks: False
     transforms:
       type: Compose

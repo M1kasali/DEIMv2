@@ -77,7 +77,6 @@ DEIMTransformer:
 PostProcessor:
   num_top_queries: 300
 
-
 ## DEIM LR-Scheduler
 epoches: 58 # 72 + 2n  # Increase to search for the optimal ema
 

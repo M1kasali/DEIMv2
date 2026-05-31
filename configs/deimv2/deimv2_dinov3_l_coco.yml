@@ -1,5 +1,5 @@
 __include__: [
-  '../dataset/coco_detection.yml',
+  '../dataset/custom_detection.yml',
   '../runtime.yml',
   '../base/dataloader.yml',
   '../base/optimizer.yml',
@@ -15,6 +15,7 @@ DEIM:
 DINOv3STAs:
   name: dinov3_vits16
   weights_path: ./ckpts/dinov3_vits16_pretrain_lvd1689m-08c60483.pth
+#  weights_path: ./ckpts/dinov3-vitb16-pretrain-lvd1689m/model.safetensors
   interaction_indexes: [5,8,11]   # only need the [1/8, 1/16, 1/32]
   finetune: True
   conv_inplane: 32
